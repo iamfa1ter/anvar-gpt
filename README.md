@@ -1,5 +1,7 @@
 # Anvar GPT CLI
 
+> **Anvar GPT (Анвар GPT)** — бесплатный ИИ-чат в браузере, без регистрации · free AI chat in your browser, no sign-up: **[anvargpt.pages.dev](https://anvargpt.pages.dev)** · [Русский](https://anvargpt.pages.dev/ru/) · [Қазақша](https://anvargpt.pages.dev/kk/) · [English](https://anvargpt.pages.dev/en/)
+
 An AI coding agent for your terminal, in hacker green. It reads and edits your
 files, runs commands, and understands photos and documents. 34 free models
 work out of the box, with no sign-up.
